@@ -1,0 +1,7 @@
+{
+  "name": "Sustainable Agroecology Assistant",
+  "description": "A conversational chatbot that answers questions about agroecology, with multilingual support and voice interaction powered by Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
